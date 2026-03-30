@@ -1,0 +1,1995 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nispecon Pest Control – Quality Service, Affordable Price</title>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Barlow+Condensed:wght@400;600;700;900&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --yellow: #f5d800;
+    --yellow-dark: #d4bb00;
+    --green: #2a7a2a;
+    --green-mid: #3a9c3a;
+    --green-light: #4dbb4d;
+    --red: #cc1111;
+    --white: #ffffff;
+    --dark: #111;
+    --gray: #f4f4f4;
+  }
+
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    font-family: 'Barlow', sans-serif;
+    background: #0f1f0f;
+    color: var(--dark);
+    overflow-x: hidden;
+  }
+
+  /* ========== NAVBAR ========== */
+  nav {
+    position: fixed;
+    top: 0; left: 0; right: 0;
+    z-index: 999;
+    background: rgba(10,30,10,0.97);
+    backdrop-filter: blur(8px);
+    border-bottom: 3px solid var(--yellow);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0.75rem 2rem;
+  }
+
+  .nav-logo {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    text-decoration: none;
+  }
+
+.nav-logo-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.logo-img {
+  height: 40px;   /* adjust size */
+  width: auto;
+  object-fit: contain;
+}
+
+  .nav-brand {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .nav-brand span:first-child {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 1.3rem;
+    color: var(--yellow);
+    letter-spacing: 2px;
+    line-height: 1;
+  }
+
+  .nav-brand span:last-child {
+    font-size: 0.68rem;
+    color: var(--green-light);
+    font-weight: 600;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+  }
+
+  .nav-links {
+    display: flex;
+    gap: 1.8rem;
+    list-style: none;
+  }
+
+  .nav-links a {
+    color: #cde;
+    text-decoration: none;
+    font-family: 'Barlow Condensed', sans-serif;
+    font-weight: 600;
+    font-size: 1rem;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    transition: color 0.2s;
+    padding: 0.2rem 0;
+    border-bottom: 2px solid transparent;
+  }
+
+  .nav-links a:hover {
+    color: var(--yellow);
+    border-color: var(--yellow);
+  }
+
+  .nav-cta {
+    background: var(--red);
+    color: var(--white) !important;
+    border: none !important;
+    padding: 0.4rem 1.1rem !important;
+    border-radius: 4px;
+    transition: background 0.2s !important;
+  }
+
+  .nav-cta:hover { background: #a30000 !important; }
+
+  .hamburger {
+    display: none;
+    flex-direction: column;
+    gap: 5px;
+    cursor: pointer;
+    background: none;
+    border: none;
+    padding: 4px;
+  }
+
+  .hamburger span {
+    display: block;
+    width: 26px;
+    height: 3px;
+    background: var(--yellow);
+    border-radius: 2px;
+    transition: all 0.3s;
+  }
+
+  /* ========== HERO ========== */
+  .hero {
+    min-height: 100vh;
+    background:
+      linear-gradient(135deg, rgba(0,60,0,0.92) 0%, rgba(20,100,20,0.85) 50%, rgba(0,40,0,0.95) 100%),
+      repeating-linear-gradient(
+        45deg,
+        transparent,
+        transparent 40px,
+        rgba(245,216,0,0.04) 40px,
+        rgba(245,216,0,0.04) 80px
+      );
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 120px 2rem 4rem;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .hero::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: radial-gradient(ellipse at 30% 60%, rgba(245,216,0,0.08) 0%, transparent 60%),
+                radial-gradient(ellipse at 80% 20%, rgba(50,180,50,0.07) 0%, transparent 50%);
+    pointer-events: none;
+  }
+
+  .hero-inner {
+    max-width: 1100px;
+    width: 100%;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 3rem;
+    align-items: center;
+  }
+
+  .hero-text h1 {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: clamp(3rem, 7vw, 5.5rem);
+    line-height: 0.95;
+    color: var(--white);
+    letter-spacing: 2px;
+  }
+
+  .hero-text h1 span {
+    color: var(--yellow);
+    display: block;
+  }
+
+  .hero-text .tagline {
+    margin-top: 1rem;
+    font-family: 'Barlow Condensed', sans-serif;
+    font-size: 1.25rem;
+    font-weight: 600;
+    color: var(--green-light);
+    letter-spacing: 2px;
+    text-transform: uppercase;
+  }
+
+  .hero-text p {
+    margin-top: 1rem;
+    color: rgba(255,255,255,0.75);
+    font-size: 1.05rem;
+    line-height: 1.6;
+    max-width: 480px;
+  }
+
+  .hero-badges {
+    display: flex;
+    gap: 0.75rem;
+    margin-top: 1.5rem;
+    flex-wrap: wrap;
+  }
+
+  .badge {
+    background: rgba(245,216,0,0.12);
+    border: 1.5px solid rgba(245,216,0,0.4);
+    color: var(--yellow);
+    font-family: 'Barlow Condensed', sans-serif;
+    font-weight: 700;
+    font-size: 0.85rem;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    padding: 0.35rem 0.9rem;
+    border-radius: 100px;
+  }
+
+  .hero-btns {
+    display: flex;
+    gap: 1rem;
+    margin-top: 2rem;
+    flex-wrap: wrap;
+  }
+
+  .btn-primary {
+    background: var(--red);
+    color: var(--white);
+    font-family: 'Barlow Condensed', sans-serif;
+    font-weight: 700;
+    font-size: 1.05rem;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    padding: 0.85rem 2rem;
+    border-radius: 6px;
+    border: none;
+    cursor: pointer;
+    text-decoration: none;
+    display: inline-block;
+    transition: background 0.2s, transform 0.15s;
+    box-shadow: 0 4px 15px rgba(204,17,17,0.4);
+  }
+
+  .btn-primary:hover { background: #a80000; transform: translateY(-2px); }
+
+  .btn-secondary {
+    background: transparent;
+    color: var(--yellow);
+    font-family: 'Barlow Condensed', sans-serif;
+    font-weight: 700;
+    font-size: 1.05rem;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    padding: 0.85rem 2rem;
+    border-radius: 6px;
+    border: 2px solid var(--yellow);
+    cursor: pointer;
+    text-decoration: none;
+    display: inline-block;
+    transition: background 0.2s, color 0.2s, transform 0.15s;
+  }
+
+  .btn-secondary:hover {
+    background: var(--yellow);
+    color: var(--dark);
+    transform: translateY(-2px);
+  }
+
+  /* Hero pest icons */
+  .hero-visual {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1.5rem;
+    animation: floatUp 1s ease-out both;
+  }
+
+  @keyframes floatUp {
+    from { opacity: 0; transform: translateY(30px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+
+  .pest-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 0.75rem;
+    width: 100%;
+    max-width: 380px;
+  }
+
+  .pest-icon {
+    aspect-ratio: 1;
+    background: rgba(0,0,0,0.4);
+    border: 2px solid rgba(245,216,0,0.25);
+    border-radius: 12px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.8rem;
+    color: var(--white);
+    gap: 0.2rem;
+    transition: border-color 0.2s, background 0.2s;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .pest-icon::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: repeating-linear-gradient(
+      -45deg,
+      transparent,
+      transparent 6px,
+      rgba(204,17,17,0.15) 6px,
+      rgba(204,17,17,0.15) 7px
+    );
+    opacity: 0;
+    transition: opacity 0.2s;
+  }
+
+  .pest-icon:hover {
+    border-color: var(--yellow);
+    background: rgba(245,216,0,0.08);
+  }
+
+  .pest-icon:hover::after { opacity: 1; }
+
+  .pest-icon span.label {
+    font-size: 0.6rem;
+    color: rgba(255,255,255,0.6);
+    font-family: 'Barlow Condensed', sans-serif;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+  }
+
+  .no-sign {
+    position: absolute;
+    top: 4px; right: 4px;
+    width: 18px; height: 18px;
+    background: var(--red);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.65rem;
+    color: white;
+    font-weight: 900;
+  }
+
+  .free-banner {
+    background: var(--yellow);
+    color: var(--dark);
+    font-family: 'Barlow Condensed', sans-serif;
+    font-weight: 900;
+    font-size: 1rem;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    padding: 0.6rem 2rem;
+    border-radius: 6px;
+    width: 100%;
+    max-width: 380px;
+    text-align: center;
+    animation: pulse 2s ease-in-out infinite;
+  }
+
+  @keyframes pulse {
+    0%, 100% { box-shadow: 0 0 0 0 rgba(245,216,0,0.5); }
+    50% { box-shadow: 0 0 0 12px rgba(245,216,0,0); }
+  }
+
+  /* ========== SECTION WRAPPER ========== */
+  section { padding: 5rem 2rem; }
+
+  .container {
+    max-width: 1100px;
+    margin: 0 auto;
+  }
+
+  .section-label {
+    font-family: 'Barlow Condensed', sans-serif;
+    font-size: 0.85rem;
+    font-weight: 700;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    color: var(--green-mid);
+    margin-bottom: 0.5rem;
+  }
+
+  .section-title {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: clamp(2.2rem, 5vw, 3.5rem);
+    line-height: 1;
+    letter-spacing: 1px;
+    color: var(--dark);
+    margin-bottom: 0.75rem;
+  }
+
+  .section-title span { color: var(--red); }
+
+  /* ========== SERVICES ========== */
+  #services {
+    background: var(--white);
+  }
+
+  .services-intro {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    gap: 2rem;
+    margin-bottom: 3rem;
+    flex-wrap: wrap;
+  }
+
+  .services-intro p {
+    color: #555;
+    max-width: 450px;
+    line-height: 1.6;
+  }
+
+  .services-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 1.5rem;
+  }
+
+  .service-card {
+    border: 2px solid #e8e8e8;
+    border-radius: 12px;
+    padding: 2rem 1.75rem;
+    transition: border-color 0.2s, box-shadow 0.2s, transform 0.2s;
+    position: relative;
+    overflow: hidden;
+    background: var(--white);
+  }
+
+  .service-card::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 0;
+    width: 5px;
+    height: 100%;
+    background: var(--green-mid);
+    transition: width 0.25s;
+  }
+
+  .service-card:hover {
+    border-color: var(--green-mid);
+    box-shadow: 0 8px 32px rgba(42,122,42,0.12);
+    transform: translateY(-3px);
+  }
+
+  .service-card:hover::before { width: 8px; }
+
+  .service-icon {
+    font-size: 2.2rem;
+    margin-bottom: 1rem;
+  }
+
+  .service-card h3 {
+    font-family: 'Barlow Condensed', sans-serif;
+    font-size: 1.3rem;
+    font-weight: 700;
+    letter-spacing: 1px;
+    color: var(--green);
+    text-transform: uppercase;
+    margin-bottom: 0.5rem;
+  }
+
+  .service-card p {
+    color: #666;
+    font-size: 0.95rem;
+    line-height: 1.55;
+  }
+
+  .service-tag {
+    display: inline-block;
+    margin-top: 1rem;
+    background: #edfaed;
+    color: var(--green);
+    font-family: 'Barlow Condensed', sans-serif;
+    font-weight: 600;
+    font-size: 0.75rem;
+    letter-spacing: 1.2px;
+    text-transform: uppercase;
+    padding: 0.2rem 0.7rem;
+    border-radius: 100px;
+  }
+
+  /* ========== PESTS ========== */
+  #pests {
+    background: #f8f8f3;
+  }
+
+  .pests-row {
+    display: flex;
+    gap: 1.2rem;
+    flex-wrap: wrap;
+    margin-top: 2.5rem;
+    justify-content: center;
+  }
+
+  .pest-pill {
+    display: flex;
+    align-items: center;
+    gap: 0.65rem;
+    background: var(--white);
+    border: 2px solid #ddd;
+    border-radius: 100px;
+    padding: 0.6rem 1.2rem;
+    font-family: 'Barlow Condensed', sans-serif;
+    font-weight: 600;
+    font-size: 1rem;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    color: #333;
+    transition: all 0.2s;
+  }
+
+  .pest-pill:hover {
+    background: var(--green);
+    color: var(--white);
+    border-color: var(--green);
+  }
+
+  .pest-pill span:first-child { font-size: 1.4rem; }
+
+  /* ========== WHY US ========== */
+  #why {
+    background: #0f2a0f;
+    position: relative;
+    overflow: hidden;
+  }
+
+  #why::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: repeating-linear-gradient(
+      90deg,
+      transparent,
+      transparent 60px,
+      rgba(245,216,0,0.03) 60px,
+      rgba(245,216,0,0.03) 61px
+    ),
+    repeating-linear-gradient(
+      0deg,
+      transparent,
+      transparent 60px,
+      rgba(245,216,0,0.03) 60px,
+      rgba(245,216,0,0.03) 61px
+    );
+    pointer-events: none;
+  }
+
+  #why .section-label { color: var(--green-light); }
+  #why .section-title { color: var(--white); }
+
+  .why-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 1.5rem;
+    margin-top: 2.5rem;
+  }
+
+  .why-card {
+    background: rgba(255,255,255,0.05);
+    border: 1.5px solid rgba(245,216,0,0.2);
+    border-radius: 12px;
+    padding: 1.75rem 1.5rem;
+    text-align: center;
+    transition: background 0.2s, border-color 0.2s;
+  }
+
+  .why-card:hover {
+    background: rgba(245,216,0,0.07);
+    border-color: rgba(245,216,0,0.5);
+  }
+
+  .why-card .icon {
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+  }
+
+  .why-card h4 {
+    font-family: 'Barlow Condensed', sans-serif;
+    font-weight: 700;
+    font-size: 1.15rem;
+    letter-spacing: 1px;
+    color: var(--yellow);
+    text-transform: uppercase;
+    margin-bottom: 0.5rem;
+  }
+
+  .why-card p {
+    color: rgba(255,255,255,0.65);
+    font-size: 0.9rem;
+    line-height: 1.55;
+  }
+
+  /* ========== CONTACT ========== */
+  #contact {
+    background: var(--white);
+  }
+
+  .contact-wrap {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 3rem;
+    align-items: start;
+  }
+
+  .contact-info h3 {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 1.8rem;
+    color: var(--green);
+    letter-spacing: 1px;
+    margin-bottom: 1.5rem;
+  }
+
+  .contact-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 1rem;
+    margin-bottom: 1.25rem;
+  }
+
+  .contact-item-icon {
+    width: 44px;
+    height: 44px;
+    background: #edfaed;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.3rem;
+    flex-shrink: 0;
+  }
+
+  .contact-item-text {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .contact-item-text strong {
+    font-family: 'Barlow Condensed', sans-serif;
+    font-weight: 700;
+    font-size: 0.8rem;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    color: #999;
+    margin-bottom: 0.15rem;
+  }
+
+  .contact-item-text a,
+  .contact-item-text span {
+    color: var(--dark);
+    text-decoration: none;
+    font-weight: 500;
+    font-size: 1rem;
+    transition: color 0.2s;
+  }
+
+  .contact-item-text a:hover { color: var(--green); }
+
+  .social-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.6rem;
+    background: #1877f2;
+    color: var(--white) !important;
+    padding: 0.6rem 1.2rem;
+    border-radius: 6px;
+    font-family: 'Barlow Condensed', sans-serif;
+    font-weight: 700;
+    font-size: 0.95rem;
+    letter-spacing: 1px;
+    text-decoration: none !important;
+    margin-top: 0.3rem;
+    transition: background 0.2s;
+  }
+
+  .social-link:hover { background: #1558b0; }
+
+  /* Contact Form */
+  .contact-form {
+    background: #f8faf8;
+    border: 2px solid #e5f0e5;
+    border-radius: 16px;
+    padding: 2.5rem;
+  }
+
+  .contact-form h3 {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 1.8rem;
+    color: var(--green);
+    letter-spacing: 1px;
+    margin-bottom: 1.5rem;
+  }
+
+  .form-group {
+    margin-bottom: 1.2rem;
+  }
+
+  .form-group label {
+    display: block;
+    font-family: 'Barlow Condensed', sans-serif;
+    font-weight: 600;
+    font-size: 0.85rem;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    color: #555;
+    margin-bottom: 0.4rem;
+  }
+
+  .form-group input,
+  .form-group select,
+  .form-group textarea {
+    width: 100%;
+    padding: 0.75rem 1rem;
+    border: 2px solid #dce8dc;
+    border-radius: 8px;
+    font-family: 'Barlow', sans-serif;
+    font-size: 1rem;
+    color: var(--dark);
+    background: var(--white);
+    transition: border-color 0.2s;
+    outline: none;
+  }
+
+  .form-group input:focus,
+  .form-group select:focus,
+  .form-group textarea:focus {
+    border-color: var(--green-mid);
+  }
+
+  .form-group textarea { resize: vertical; min-height: 100px; }
+
+  .form-submit {
+    width: 100%;
+    background: var(--green);
+    color: var(--white);
+    font-family: 'Barlow Condensed', sans-serif;
+    font-weight: 700;
+    font-size: 1.1rem;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    padding: 0.9rem;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background 0.2s, transform 0.15s;
+    margin-top: 0.5rem;
+  }
+
+  .form-submit:hover {
+    background: var(--green-mid);
+    transform: translateY(-2px);
+  }
+
+  /* ========== CTA STRIP ========== */
+  .cta-strip {
+    background: var(--yellow);
+    padding: 3rem 2rem;
+    text-align: center;
+  }
+
+  .cta-strip h2 {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: clamp(1.8rem, 4vw, 3rem);
+    color: var(--dark);
+    letter-spacing: 2px;
+    margin-bottom: 0.5rem;
+  }
+
+  .cta-strip p {
+    color: rgba(0,0,0,0.65);
+    margin-bottom: 1.5rem;
+    font-size: 1.05rem;
+  }
+
+  .cta-strip .btn-primary {
+    font-size: 1.15rem;
+    padding: 1rem 2.5rem;
+    background: var(--dark);
+    box-shadow: none;
+  }
+
+  .cta-strip .btn-primary:hover { background: var(--green); }
+
+  /* ========== FOOTER ========== */
+  footer {
+    background: #060f06;
+    color: rgba(255,255,255,0.6);
+    padding: 2.5rem 2rem;
+    text-align: center;
+    border-top: 3px solid var(--yellow);
+  }
+
+  footer .footer-brand {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 1.8rem;
+    color: var(--yellow);
+    letter-spacing: 3px;
+    margin-bottom: 0.5rem;
+  }
+
+  footer p { font-size: 0.9rem; line-height: 1.6; }
+
+  /* ========== MOBILE NAV ========== */
+  @media (max-width: 768px) {
+    .hamburger { display: flex; }
+
+    .nav-links {
+      display: none;
+      position: fixed;
+      top: 68px; left: 0; right: 0;
+      background: rgba(10,30,10,0.98);
+      flex-direction: column;
+      padding: 1.5rem 2rem;
+      gap: 1.2rem;
+      border-bottom: 3px solid var(--yellow);
+    }
+
+    .nav-links.open { display: flex; }
+
+    .hero-inner {
+      grid-template-columns: 1fr;
+      text-align: center;
+    }
+
+    .hero-badges, .hero-btns { justify-content: center; }
+
+    .hero-visual { align-items: center; }
+
+    .pest-grid { max-width: 320px; margin: 0 auto; }
+
+    .services-intro { flex-direction: column; }
+
+    .contact-wrap { grid-template-columns: 1fr; }
+
+    .why-grid { grid-template-columns: 1fr 1fr; }
+  }
+
+  @media (max-width: 480px) {
+    .why-grid { grid-template-columns: 1fr; }
+    .pest-grid { grid-template-columns: repeat(4, 1fr); }
+  }
+
+  /* ========== DOCUMENTATION / GALLERY ========== */
+  #documentation {
+    background: #fff;
+  }
+
+  .doc-filter-bar {
+    display: flex;
+    gap: 0.6rem;
+    flex-wrap: wrap;
+    margin-top: 1.5rem;
+    margin-bottom: 2.5rem;
+  }
+
+  .filter-btn {
+    background: transparent;
+    border: 2px solid #ddd;
+    color: #555;
+    font-family: 'Barlow Condensed', sans-serif;
+    font-weight: 600;
+    font-size: 0.88rem;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    padding: 0.4rem 1rem;
+    border-radius: 100px;
+    cursor: pointer;
+    transition: all 0.2s;
+  }
+
+  .filter-btn:hover,
+  .filter-btn.active {
+    background: var(--green);
+    border-color: var(--green);
+    color: #fff;
+  }
+
+  .gallery-grid {
+    columns: 3;
+    column-gap: 1.2rem;
+  }
+
+  @media (max-width: 900px) { .gallery-grid { columns: 2; } }
+  @media (max-width: 520px) { .gallery-grid { columns: 1; } }
+
+  .gallery-item {
+    break-inside: avoid;
+    margin-bottom: 1.2rem;
+    border-radius: 12px;
+    overflow: hidden;
+    position: relative;
+    border: 2px solid #e8e8e8;
+    cursor: pointer;
+    transition: transform 0.25s, box-shadow 0.25s;
+    background: #f0f0f0;
+  }
+
+  .gallery-item:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 12px 36px rgba(0,0,0,0.15);
+  }
+
+  .gallery-item img {
+    width: 100%;
+    display: block;
+    transition: transform 0.35s;
+  }
+
+  .gallery-item:hover img { transform: scale(1.04); }
+
+  .gallery-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(to top, rgba(0,0,0,0.75) 0%, transparent 55%);
+    opacity: 0;
+    transition: opacity 0.25s;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    padding: 1rem;
+  }
+
+  .gallery-item:hover .gallery-overlay { opacity: 1; }
+
+  .gallery-overlay-label {
+    font-family: 'Barlow Condensed', sans-serif;
+    font-weight: 700;
+    font-size: 0.95rem;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    color: var(--white);
+  }
+
+  .gallery-overlay-tag {
+    display: inline-block;
+    margin-top: 0.3rem;
+    background: var(--yellow);
+    color: var(--dark);
+    font-family: 'Barlow Condensed', sans-serif;
+    font-weight: 700;
+    font-size: 0.7rem;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    padding: 0.15rem 0.6rem;
+    border-radius: 100px;
+    width: fit-content;
+  }
+
+  /* Placeholder photo cards (colored blocks with icons) */
+  .photo-block {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    font-size: 2.8rem;
+    min-height: 180px;
+  }
+
+  .photo-block.tall { min-height: 260px; }
+  .photo-block.short { min-height: 140px; }
+
+  .photo-block .pb-label {
+    font-family: 'Barlow Condensed', sans-serif;
+    font-weight: 700;
+    font-size: 0.75rem;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    color: rgba(255,255,255,0.7);
+  }
+
+  /* Lightbox */
+  .lightbox {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,0.92);
+    z-index: 2000;
+    align-items: center;
+    justify-content: center;
+    padding: 1.5rem;
+    flex-direction: column;
+    gap: 1rem;
+  }
+
+  .lightbox.open { display: flex; }
+
+  .lightbox img {
+    max-width: 90vw;
+    max-height: 75vh;
+    border-radius: 10px;
+    object-fit: contain;
+    box-shadow: 0 20px 60px rgba(0,0,0,0.6);
+  }
+
+  .lightbox-placeholder {
+    max-width: 90vw;
+    max-height: 75vh;
+    min-width: 320px;
+    min-height: 280px;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 0.75rem;
+    box-shadow: 0 20px 60px rgba(0,0,0,0.6);
+  }
+
+  .lightbox-caption {
+    color: rgba(255,255,255,0.85);
+    font-family: 'Barlow Condensed', sans-serif;
+    font-size: 1.1rem;
+    font-weight: 600;
+    letter-spacing: 1px;
+    text-align: center;
+  }
+
+  .lightbox-tag {
+    background: var(--yellow);
+    color: var(--dark);
+    font-family: 'Barlow Condensed', sans-serif;
+    font-weight: 700;
+    font-size: 0.8rem;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    padding: 0.25rem 0.85rem;
+    border-radius: 100px;
+  }
+
+  .lightbox-close {
+    position: fixed;
+    top: 1.25rem; right: 1.5rem;
+    background: rgba(255,255,255,0.1);
+    border: 1.5px solid rgba(255,255,255,0.2);
+    color: #fff;
+    font-size: 1.5rem;
+    width: 42px; height: 42px;
+    border-radius: 50%;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: background 0.2s;
+  }
+
+  .lightbox-close:hover { background: rgba(255,255,255,0.25); }
+
+  .lightbox-nav {
+    display: flex;
+    gap: 1rem;
+    margin-top: 0.25rem;
+  }
+
+  .lightbox-nav button {
+    background: rgba(255,255,255,0.1);
+    border: 1.5px solid rgba(255,255,255,0.2);
+    color: #fff;
+    font-size: 1.2rem;
+    padding: 0.5rem 1.2rem;
+    border-radius: 8px;
+    cursor: pointer;
+    font-family: 'Barlow Condensed', sans-serif;
+    font-weight: 600;
+    letter-spacing: 1px;
+    transition: background 0.2s;
+  }
+
+  .lightbox-nav button:hover { background: rgba(255,255,255,0.22); }
+
+  /* ========== TESTIMONIALS ========== */
+  #testimonials {
+    background: #0f2a0f;
+    position: relative;
+    overflow: hidden;
+  }
+
+  #testimonials::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: radial-gradient(ellipse at 20% 50%, rgba(245,216,0,0.05) 0%, transparent 55%),
+                radial-gradient(ellipse at 80% 30%, rgba(50,180,50,0.06) 0%, transparent 50%);
+    pointer-events: none;
+  }
+
+  #testimonials .section-label { color: var(--green-light); }
+  #testimonials .section-title { color: var(--white); }
+
+  .testimonials-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 1.5rem;
+    margin-top: 2.5rem;
+  }
+
+  .testimonial-card {
+    background: rgba(255,255,255,0.05);
+    border: 1.5px solid rgba(245,216,0,0.18);
+    border-radius: 16px;
+    padding: 1.75rem;
+    position: relative;
+    transition: border-color 0.25s, background 0.25s, transform 0.25s;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+  }
+
+  .testimonial-card:hover {
+    border-color: rgba(245,216,0,0.5);
+    background: rgba(245,216,0,0.06);
+    transform: translateY(-4px);
+  }
+
+  .testimonial-card::before {
+    content: '\201C';
+    position: absolute;
+    top: -8px; left: 20px;
+    font-size: 5rem;
+    line-height: 1;
+    color: var(--yellow);
+    opacity: 0.18;
+    font-family: Georgia, serif;
+    pointer-events: none;
+  }
+
+  .testimonial-header {
+    display: flex;
+    align-items: center;
+    gap: 0.85rem;
+  }
+
+  .testimonial-avatar {
+    width: 46px;
+    height: 46px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, var(--green-mid), var(--yellow));
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 1.25rem;
+    color: var(--dark);
+    flex-shrink: 0;
+    border: 2px solid rgba(245,216,0,0.3);
+  }
+
+  .testimonial-meta {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .testimonial-name {
+    font-family: 'Barlow Condensed', sans-serif;
+    font-weight: 700;
+    font-size: 1rem;
+    color: var(--white);
+    letter-spacing: 0.5px;
+  }
+
+  .testimonial-date {
+    font-size: 0.78rem;
+    color: rgba(255,255,255,0.45);
+    margin-top: 0.1rem;
+  }
+
+  .fb-recommend {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.35rem;
+    font-size: 0.78rem;
+    color: var(--green-light);
+    font-family: 'Barlow Condensed', sans-serif;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+  }
+
+  .fb-recommend span { font-size: 0.85rem; }
+
+  .testimonial-stars {
+    display: flex;
+    gap: 3px;
+  }
+
+  .testimonial-stars span {
+    color: var(--yellow);
+    font-size: 0.9rem;
+  }
+
+  .testimonial-text {
+    color: rgba(255,255,255,0.8);
+    font-size: 0.97rem;
+    line-height: 1.65;
+    flex: 1;
+  }
+
+  .testimonial-tag {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    background: rgba(42,122,42,0.3);
+    border: 1px solid rgba(77,187,77,0.3);
+    color: var(--green-light);
+    font-family: 'Barlow Condensed', sans-serif;
+    font-weight: 600;
+    font-size: 0.75rem;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    padding: 0.25rem 0.75rem;
+    border-radius: 100px;
+    width: fit-content;
+  }
+
+  .testimonial-fb-badge {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    margin-top: 0.25rem;
+    padding-top: 0.75rem;
+    border-top: 1px solid rgba(255,255,255,0.08);
+  }
+
+  .fb-icon {
+    width: 22px;
+    height: 22px;
+    background: #1877f2;
+    border-radius: 4px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 900;
+    font-size: 0.8rem;
+    color: white;
+    flex-shrink: 0;
+  }
+
+  .fb-label {
+    font-size: 0.78rem;
+    color: rgba(255,255,255,0.35);
+    font-style: italic;
+  }
+
+  /* ========== SCROLL ANIMATION ========== */
+  .reveal {
+    opacity: 0;
+    transform: translateY(24px);
+    transition: opacity 0.55s ease, transform 0.55s ease;
+  }
+
+  .reveal.visible {
+    opacity: 1;
+    transform: none;
+  }
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <a class="nav-logo" href="#">
+
+    <div class="nav-logo-icon">
+      <img src="logo.png" alt="Logo" class="logo-img">
+
+    </div>
+
+    <div class="nav-brand">
+      <span>Nispecon</span>
+      <span>Pest Control</span>
+    </div>
+
+  </a>
+  <button class="hamburger" onclick="toggleNav()" aria-label="Menu">
+    <span></span><span></span><span></span>
+  </button>
+  <ul class="nav-links" id="navLinks">
+    <li><a href="#services">Services</a></li>
+    <li><a href="#pests">Pests</a></li>
+    <li><a href="#why">Why Us</a></li>
+    <li><a href="#documentation">Documentation</a></li>
+    <li><a href="#testimonials">Reviews</a></li>
+    <li><a href="#contact" class="nav-cta">Inquire Now</a></li>
+  </ul>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-inner">
+    <div class="hero-text reveal">
+      <div class="section-label">Licensed & Trusted Pest Experts</div>
+      <h1>Nispecon<span>Pest Control</span></h1>
+      <p class="tagline">Quality Service in Affordable Price</p>
+      <p>Professional pest management solutions for homes and businesses. We eliminate pests — fast, safe, and guaranteed.</p>
+      <div class="hero-badges">
+        <span class="badge">✔ Free Inspection</span>
+        <span class="badge">✔ Free Estimate</span>
+        <span class="badge">✔ Madaling Kausap</span>
+      </div>
+      <div class="hero-btns">
+        <a href="#contact" class="btn-primary">Inquire Here →</a>
+        <a href="tel:09569920551" class="btn-secondary">📞 Call Now</a>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="pest-grid">
+        <div class="pest-icon">🪲<span class="label">Termite</span><span class="no-sign">✕</span></div>
+        <div class="pest-icon">🦟<span class="label">Mosquito</span><span class="no-sign">✕</span></div>
+        <div class="pest-icon">🐜<span class="label">Ant</span><span class="no-sign">✕</span></div>
+        <div class="pest-icon">🪳<span class="label">Roach</span><span class="no-sign">✕</span></div>
+        <div class="pest-icon">🐁<span class="label">Rat</span><span class="no-sign">✕</span></div>
+        <div class="pest-icon">🦟<span class="label">Flying</span><span class="no-sign">✕</span></div>
+        <div class="pest-icon">🕷️<span class="label">Spider</span><span class="no-sign">✕</span></div>
+        <div class="pest-icon">🐝<span class="label">Bee</span><span class="no-sign">✕</span></div>
+      </div>
+      <div class="free-banner">🎉 FREE Inspection & FREE Estimate!!!</div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section id="services">
+  <div class="container">
+    <div class="services-intro reveal">
+      <div>
+        <div class="section-label">What We Offer</div>
+        <h2 class="section-title">Services <span>Offered</span></h2>
+      </div>
+      <p>We provide comprehensive pest control services for residential and commercial clients. Every treatment is tailored to your specific needs.</p>
+    </div>
+    <div class="services-grid">
+      <div class="service-card reveal">
+        <div class="service-icon">🪵</div>
+        <h3>Termite Control</h3>
+        <p>Advanced termite elimination treatments to protect the structural integrity of your home or building from costly damage.</p>
+        <span class="service-tag">Highly Recommended</span>
+      </div>
+      <div class="service-card reveal">
+        <div class="service-icon">🌱</div>
+        <h3>Soil Poisoning</h3>
+        <p>Effective soil treatment to create a chemical barrier against subterranean termites and soil-borne pests — before they strike.</p>
+        <div style="margin-top:0.75rem; display:flex; gap:0.4rem; flex-wrap:wrap;">
+          <span class="service-tag">Pre-Construction</span>
+          <span class="service-tag">Post-Construction</span>
+        </div>
+      </div>
+      <div class="service-card reveal">
+        <div class="service-icon">🏠</div>
+        <h3>General Pest Control</h3>
+        <p>Full-spectrum treatment targeting common household and commercial pests for a clean, safe, pest-free environment.</p>
+        <span class="service-tag">Residential & Commercial</span>
+      </div>
+      <div class="service-card reveal">
+        <div class="service-icon">🦟</div>
+        <h3>Ant & Mosquito</h3>
+        <p>Targeted treatments to eliminate ant colonies and reduce mosquito populations around your property.</p>
+        <span class="service-tag">Outdoor & Indoor</span>
+      </div>
+      <div class="service-card reveal">
+        <div class="service-icon">🪳</div>
+        <h3>Cockroach Control</h3>
+        <p>Fast-acting cockroach extermination using safe, effective methods that eliminate entire colonies.</p>
+        <span class="service-tag">Kitchen-Safe</span>
+      </div>
+      <div class="service-card reveal">
+        <div class="service-icon">🐁</div>
+        <h3>Rat & Mice</h3>
+        <p>Professional rodent control and exclusion services to protect your property from disease-carrying pests.</p>
+        <span class="service-tag">Prevention Included</span>
+      </div>
+      <div class="service-card reveal">
+        <div class="service-icon">🕷️</div>
+        <h3>Tick & Flea</h3>
+        <p>Comprehensive treatment that targets tick and flea infestations at all life stages — safe for your family and pets.</p>
+        <span class="service-tag">Pet-Friendly Process</span>
+      </div>
+      <div class="service-card reveal">
+        <div class="service-icon">🐝</div>
+        <h3>Flying Insects</h3>
+        <p>Removal and control of bees, wasps, flies, and all flying insects that pose a threat to your environment.</p>
+        <span class="service-tag">All Flying Pests</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PESTS -->
+<section id="pests">
+  <div class="container reveal">
+    <div class="section-label">We Eliminate</div>
+    <h2 class="section-title">Pests We <span>Target</span></h2>
+    <div class="pests-row">
+      <div class="pest-pill"><span>🪲</span> Termites</div>
+      <div class="pest-pill"><span>🦟</span> Mosquitoes</div>
+      <div class="pest-pill"><span>🐜</span> Ants</div>
+      <div class="pest-pill"><span>🪳</span> Cockroaches</div>
+      <div class="pest-pill"><span>🐁</span> Rats & Mice</div>
+      <div class="pest-pill"><span>🕷️</span> Ticks & Fleas</div>
+      <div class="pest-pill"><span>🐝</span> Bees & Wasps</div>
+      <div class="pest-pill"><span>🪰</span> All Flying Insects</div>
+    </div>
+  </div>
+</section>
+
+<!-- WHY US -->
+<section id="why">
+  <div class="container">
+    <div class="reveal">
+      <div class="section-label">Why Choose Us</div>
+      <h2 class="section-title" style="color:#fff;">Trusted. <span style="color:var(--yellow);">Reliable.</span> Affordable.</h2>
+    </div>
+    <div class="why-grid">
+      <div class="why-card reveal">
+        <div class="icon">🎯</div>
+        <h4>Effective Results</h4>
+        <p>Our treatments are proven to eliminate pests at the source — not just on the surface.</p>
+      </div>
+      <div class="why-card reveal">
+        <div class="icon">💰</div>
+        <h4>Affordable Pricing</h4>
+        <p>Quality service shouldn't break the bank. We offer competitive rates without compromising results.</p>
+      </div>
+      <div class="why-card reveal">
+        <div class="icon">🤝</div>
+        <h4>Madaling Kausap</h4>
+        <p>Easy to talk to, fast to respond. Deal agad — no hassle, no long waiting times.</p>
+      </div>
+      <div class="why-card reveal">
+        <div class="icon">🔍</div>
+        <h4>Free Inspection</h4>
+        <p>We assess your pest problem at no charge so you know exactly what you're dealing with.</p>
+      </div>
+      <div class="why-card reveal">
+        <div class="icon">📋</div>
+        <h4>Free Estimate</h4>
+        <p>Transparent pricing with no hidden fees. Get a full estimate before any work begins.</p>
+      </div>
+      <div class="why-card reveal">
+        <div class="icon">🛡️</div>
+        <h4>Safe Methods</h4>
+        <p>We use responsible treatments that are effective against pests but safe for your family.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- DOCUMENTATION -->
+<section id="documentation">
+  <div class="container">
+    <div class="reveal">
+      <div class="section-label">Our Work in Action</div>
+      <h2 class="section-title">Documentation <span>&amp; Gallery</span></h2>
+      <p style="color:#555; margin-top:0.5rem; max-width:560px;">Real on-site photos from our pest control treatments — termite control, soil poisoning, general pest services, and more.</p>
+    </div>
+
+    <!-- Filter Buttons -->
+    <div class="doc-filter-bar reveal">
+      <button class="filter-btn active" onclick="filterGallery('all', this)">All</button>
+      <button class="filter-btn" onclick="filterGallery('termite', this)">Termite Control</button>
+      <button class="filter-btn" onclick="filterGallery('soil', this)">Soil Poisoning</button>
+      <button class="filter-btn" onclick="filterGallery('general', this)">General Pest</button>
+      <button class="filter-btn" onclick="filterGallery('team', this)">Our Team</button>
+    </div>
+
+    <!-- Gallery Grid -->
+    <div class="gallery-grid reveal" id="galleryGrid">
+
+      <div class="gallery-item" data-cat="termite" data-index="0" onclick="openLightbox(0)">
+        
+  <div class="photo-block" style="background:linear-gradient(135deg,#1a4a1a,#2a7a2a);">
+      <img src="pic5.jpg" alt="Termite Damage Wood">
+
+    <span class="pb-label">Termite Damage — Wood</span>
+  </div>
+
+        <div class="gallery-overlay">
+          <span class="gallery-overlay-label">Termite-Damaged Wood</span>
+          <span class="gallery-overlay-tag">Termite Control</span>
+        </div>
+      </div>
+
+      <div class="gallery-item" data-cat="team" data-index="1" onclick="openLightbox(1)">
+       
+        <div class="photo-block" style="background:linear-gradient(135deg,#1a4a1a,#2a7a2a);">
+        
+          <img src="pic1.jpg" alt="Termite Damage Wood">
+
+          <span class="pb-label">Technician On-Site</span>
+        </div>
+
+
+        <div class="gallery-overlay">
+          <span class="gallery-overlay-label">Technician Spraying</span>
+          <span class="gallery-overlay-tag">General Pest</span>
+        </div>
+      </div>
+
+      <div class="gallery-item" data-cat="soil" data-index="2" onclick="openLightbox(2)">
+        <div class="photo-block short" style="background:linear-gradient(135deg,#3a2800,#6b4a1a);">
+          
+          <img src="pic2.jpg" alt="Termite Damage Wood">
+
+          <span class="pb-label">Soil Treatment</span>
+        </div>
+        <div class="gallery-overlay">
+          <span class="gallery-overlay-label">Soil Poisoning Application</span>
+          <span class="gallery-overlay-tag">Soil Poisoning</span>
+        </div>
+      </div>
+
+      <div class="gallery-item" data-cat="termite" data-index="3" onclick="openLightbox(3)">
+        <div class="photo-block" style="background:linear-gradient(135deg,#4a1a00,#8a3a00);">
+          
+          <img src="pic3.jpg" alt="Termite Damage Wood">
+
+          <span class="pb-label">Termite Colony Found</span>
+        </div>
+        <div class="gallery-overlay">
+          <span class="gallery-overlay-label">Termite Colony Inspection</span>
+          <span class="gallery-overlay-tag">Termite Control</span>
+        </div>
+      </div>
+
+      <div class="gallery-item" data-cat="general" data-index="4" onclick="openLightbox(4)">
+        <div class="photo-block tall" style="background:linear-gradient(135deg,#0a2a3a,#1a5a6a);">
+          <img src="pic4.jpg" alt="Termite Damage Wood">
+          <span class="pb-label">Misting Treatment</span>
+        </div>
+        <div class="gallery-overlay">
+          <span class="gallery-overlay-label">Backpack Misting — Outdoors</span>
+          <span class="gallery-overlay-tag">General Pest</span>
+        </div>
+      </div>
+
+      <div class="gallery-item" data-cat="termite" data-index="5" onclick="openLightbox(5)">
+        <div class="photo-block short" style="background:linear-gradient(135deg,#2a1a00,#5a3a00);">
+          <img src="pic6.jpg" alt="Termite Damage Wood">
+          <span class="pb-label">Ocular Inspection</span>
+        </div>
+        <div class="gallery-overlay">
+          <span class="gallery-overlay-label">Pre-Treatment Ocular</span>
+          <span class="gallery-overlay-tag">Inspection</span>
+        </div>
+      </div>
+
+      <div class="gallery-item" data-cat="team" data-index="6" onclick="openLightbox(6)">
+        <div class="photo-block" style="background:linear-gradient(135deg,#1a3a1a,#2a6a2a);">
+         <img src="pic7.jpg" alt="Termite Damage Wood">
+          <span class="pb-label">Drilling — Soil Treatment</span>
+        </div>
+        <div class="gallery-overlay">
+          <span class="gallery-overlay-label">Soil Drilling Process</span>
+          <span class="gallery-overlay-tag">Soil Poisoning</span>
+        </div>
+      </div>
+
+      <div class="gallery-item" data-cat="general" data-index="7" onclick="openLightbox(7)">
+        <div class="photo-block" style="background:linear-gradient(135deg,#1a0a2a,#3a1a5a);">
+          <img src="pic8.jpg" alt="Termite Damage Wood">
+          <span class="pb-label">Indoor Treatment</span>
+        </div>
+        <div class="gallery-overlay">
+          <span class="gallery-overlay-label">Indoor Pest Treatment</span>
+          <span class="gallery-overlay-tag">General Pest</span>
+        </div>
+      </div>
+
+      <div class="gallery-item" data-cat="soil" data-index="8" onclick="openLightbox(8)">
+        <div class="photo-block tall" style="background:linear-gradient(135deg,#2a1800,#5a3800);">
+          <img src="pic9.jpg" alt="Termite Damage Wood">
+          <span class="pb-label">Equipment Setup</span>
+        </div>
+        <div class="gallery-overlay">
+          <span class="gallery-overlay-label">Pre-Construction Soil Setup</span>
+          <span class="gallery-overlay-tag">Soil Poisoning</span>
+        </div>
+      </div>
+
+      <div class="gallery-item" data-cat="team" data-index="9" onclick="openLightbox(9)">
+        <div class="photo-block short" style="background:linear-gradient(135deg,#003a1a,#007a3a);">
+          <img src="pic10.jpg" alt="Termite Damage Wood">
+          <span class="pb-label">Team After Service</span>
+        </div>
+        <div class="gallery-overlay">
+          <span class="gallery-overlay-label">Nispecon Team</span>
+          <span class="gallery-overlay-tag">Our Team</span>
+        </div>
+      </div>
+
+      <div class="gallery-item" data-cat="termite" data-index="10" onclick="openLightbox(10)">
+        <div class="photo-block" style="background:linear-gradient(135deg,#3a2a00,#7a5a00);">
+          <img src="pic11.jpg" alt="Termite Damage Wood">
+          <span class="pb-label">Post-Treatment Check</span>
+        </div>
+        <div class="gallery-overlay">
+          <span class="gallery-overlay-label">Post-Treatment Follow-Up</span>
+          <span class="gallery-overlay-tag">Termite Control</span>
+        </div>
+      </div>
+
+      <div class="gallery-item" data-cat="general" data-index="11" onclick="openLightbox(11)">
+        <div class="photo-block" style="background:linear-gradient(135deg,#002a3a,#005a7a);">
+          <img src="pic12.jpg" alt="Termite Damage Wood">
+          <span class="pb-label">Garden / Outdoor Spray</span>
+        </div>
+        <div class="gallery-overlay">
+          <span class="gallery-overlay-label">Outdoor Garden Treatment</span>
+          <span class="gallery-overlay-tag">General Pest</span>
+        </div>
+      </div>
+
+    </div><!-- /gallery-grid -->
+
+    <p class="reveal" style="text-align:center; color:#999; font-size:0.88rem; margin-top:1.5rem; font-style:italic;">
+      📸 Upload your own photos via Facebook: <a href="https://www.facebook.com/NISPECON" target="_blank" style="color:var(--green);">facebook.com/NISPECON</a>
+    </p>
+  </div>
+</section>
+
+<!-- LIGHTBOX -->
+<div class="lightbox" id="lightbox" onclick="closeLightboxOutside(event)">
+  <button class="lightbox-close" onclick="closeLightbox()">✕</button>
+  <div class="lightbox-placeholder" id="lbPlaceholder"></div>
+  <div class="lightbox-caption" id="lbCaption"></div>
+  <span class="lightbox-tag" id="lbTag"></span>
+  <div class="lightbox-nav">
+    <button onclick="shiftLightbox(-1)">← Prev</button>
+    <button onclick="shiftLightbox(1)">Next →</button>
+  </div>
+</div>
+
+<!-- TESTIMONIALS -->
+<section id="testimonials">
+  <div class="container">
+    <div class="reveal">
+      <div class="section-label">What Our Clients Say</div>
+      <h2 class="section-title">Happy <span style="color:var(--yellow);">Clients</span></h2>
+    </div>
+    <div class="testimonials-grid">
+
+      <!-- Review 1 – Sheena -->
+      <div class="testimonial-card reveal">
+        <div class="testimonial-header">
+          <div class="testimonial-avatar">S</div>
+          <div class="testimonial-meta">
+            <span class="testimonial-name">Sheena Simuangco-Balugay</span>
+            <span class="testimonial-date">October 2, 2025</span>
+            <span class="fb-recommend"><span>👍</span> recommends Nispecon Pest Control</span>
+          </div>
+        </div>
+        <div class="testimonial-stars">
+          <span>⭐</span><span>⭐</span><span>⭐</span><span>⭐</span><span>⭐</span>
+        </div>
+        <p class="testimonial-text">
+          Salamat po sa mabilis na transaction. Maayos kausap at mabilis po mag respond sila Sir Bejie. Happy client po kami since 2024 😊
+        </p>
+        <span class="testimonial-tag">✔ Loyal Client Since 2024</span>
+        <div class="testimonial-fb-badge">
+          <div class="fb-icon">f</div>
+          <span class="fb-label">Review via Facebook</span>
+        </div>
+      </div>
+
+      <!-- Review 2 – Fiel John -->
+      <div class="testimonial-card reveal">
+        <div class="testimonial-header">
+          <div class="testimonial-avatar">F</div>
+          <div class="testimonial-meta">
+            <span class="testimonial-name">Fiel John Meria</span>
+            <span class="testimonial-date">May 8, 2025</span>
+            <span class="fb-recommend"><span>👍</span> recommends Nispecon Pest Control</span>
+          </div>
+        </div>
+        <div class="testimonial-stars">
+          <span>⭐</span><span>⭐</span><span>⭐</span><span>⭐</span><span>⭐</span>
+        </div>
+        <p class="testimonial-text">
+          Madaling kausap at hindi holdap sa presyo. Maingat at makikita na maayos magtrabaho mga tao. Thankful ako kay Lord nahanap ko Nispecon Pest Control kasi kakabili lang namin ng bahay at importante bawat gastos mapunta sa maayos na serbisyo.
+        </p>
+        <span class="testimonial-tag">✔ Affordable & Professional</span>
+        <div class="testimonial-fb-badge">
+          <div class="fb-icon">f</div>
+          <span class="fb-label">Review via Facebook</span>
+        </div>
+      </div>
+
+      <!-- Review 3 – Abbey -->
+      <div class="testimonial-card reveal">
+        <div class="testimonial-header">
+          <div class="testimonial-avatar">A</div>
+          <div class="testimonial-meta">
+            <span class="testimonial-name">Abbey Pimentel</span>
+            <span class="testimonial-date">July 3, 2022</span>
+            <span class="fb-recommend"><span>👍</span> recommends Nispecon Pest Control</span>
+          </div>
+        </div>
+        <div class="testimonial-stars">
+          <span>⭐</span><span>⭐</span><span>⭐</span><span>⭐</span><span>⭐</span>
+        </div>
+        <p class="testimonial-text">
+          Madaling kausap. Maayos trumabaho. Nakikinig sa clients at maayos magpaliwanag on any matter relevant sa pest control and behavior. Hindi sila basta basta gawa agad — they inquire first about sa layout ng area (they even made an ocular before actual service), lalo sa positioning ng mga underground pipes and cables para sure na walang tatamaan sa pagdrill ng ground for soil poisoning. Very friendly and respectful ang mga gumagawa.<br><br>
+          I am very satisfied with their services: termite control, general pest control, and AC cleaning. The termite control comes with a contract, with regular checks every 3 months for 1 year after the first procedure.<br><br>
+          Now I am at ease na hindi na basta basta mapapasukan ng anay ang bahay namin. Indeed, <em>prevention is better than renovation.</em>
+        </p>
+        <span class="testimonial-tag">✔ Termite + General Pest Control</span>
+        <div class="testimonial-fb-badge">
+          <div class="fb-icon">f</div>
+          <span class="fb-label">Review via Facebook</span>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- CTA STRIP -->
+<div class="cta-strip reveal">
+  <h2>🎉 FREE INSPECTION & FREE ESTIMATE!</h2>
+  <p>Don't let pests take over. Contact us today — Madaling Kausap, Deal Agad!</p>
+  <a href="#contact" class="btn-primary">Inquire Here Now →</a>
+</div>
+
+<!-- CONTACT -->
+<section id="contact">
+  <div class="container">
+    <div class="reveal" style="margin-bottom:2.5rem;">
+      <div class="section-label">Get In Touch</div>
+      <h2 class="section-title">Contact <span>Us</span></h2>
+    </div>
+    <div class="contact-wrap">
+      <div class="contact-info reveal">
+        <h3>Reach Us Anytime</h3>
+        <div class="contact-item">
+          <div class="contact-item-icon">📞</div>
+          <div class="contact-item-text">
+            <strong>Globe</strong>
+            <a href="tel:09569920551">0956-992-0551</a>
+          </div>
+        </div>
+        <div class="contact-item">
+          <div class="contact-item-icon">📱</div>
+          <div class="contact-item-text">
+            <strong>Smart</strong>
+            <a href="tel:09215978399">0921-597-8399</a>
+          </div>
+        </div>
+        <div class="contact-item">
+          <div class="contact-item-icon">☎️</div>
+          <div class="contact-item-text">
+            <strong>Telephone</strong>
+            <a href="tel:0495307241">049-530-7241</a>
+          </div>
+        </div>
+        <div class="contact-item">
+          <div class="contact-item-icon">🌐</div>
+          <div class="contact-item-text">
+            <strong>Facebook Page</strong>
+            <a href="https://www.facebook.com/NISPECON" target="_blank" class="social-link">
+              <span>f</span> facebook.com/NISPECON
+            </a>
+          </div>
+        </div>
+        <div style="margin-top:1.5rem; padding:1.25rem; background:#f0faf0; border-radius:12px; border:1.5px solid #c5e8c5;">
+          <p style="font-family:'Barlow Condensed',sans-serif; font-weight:700; font-size:1.1rem; color:var(--green); text-transform:uppercase; letter-spacing:1px; margin-bottom:0.3rem;">Madaling Kausap — Deal Agad!</p>
+          <p style="color:#555; font-size:0.95rem;">We respond quickly and make the process as easy as possible for you. Reach out and we'll handle the rest.</p>
+        </div>
+      </div>
+
+      <div class="contact-form reveal">
+        
+        <form id="inquiryForm" class="contact-form">
+  <h3>Send Inquiry</h3>
+
+  <div class="form-group">
+    <label>Full Name</label>
+    <input type="text" name="user_name" required>
+  </div>
+
+  <div class="form-group">
+    <label>Email Address</label>
+    <input type="email" name="user_email" required>
+  </div>
+
+  <div class="form-group">
+    <label>Phone Number</label>
+    <input type="text" name="user_phone" required>
+  </div>
+
+  <div class="form-group">
+    <label>Service Needed</label>
+    <select name="service">
+      <option>Termite Control</option>
+      <option>Soil Poisoning</option>
+      <option>General Pest Control</option>
+      <option>Ant & Mosquito</option>
+      <option>Cockroach Control</option>
+      <option>Rat & Mice</option>
+    </select>
+  </div>
+
+  <div class="form-group">
+    <label>Message</label>
+    <textarea name="message" required></textarea>
+  </div>
+
+  <button type="submit" class="form-submit">Send Inquiry →</button>
+  </form>
+
+
+
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-brand">Nispecon Pest Control</div>
+  <p>Quality Service in Affordable Price</p>
+  <p style="margin-top:0.5rem;">Globe: 0956-992-0551 &nbsp;|&nbsp; Smart: 0921-597-8399 &nbsp;|&nbsp; Tel: 049-530-7241</p>
+  <p style="margin-top:0.5rem;">
+    <a href="mailto:nispeconpestcontrol29@gmail.com" target="_blank" style="color:var(--yellow); text-decoration:none;">Email: nispeconpestcontrol29@gmail.com</a>
+  </p>
+  <p style="margin-top:1rem; font-size:0.8rem; opacity:0.5;">© 2024 Nispecon Pest Control. All rights reserved.</p>
+</footer>
+
+
+
+
+
+<script>
+
+  // Nav toggle
+  function toggleNav() {
+    document.getElementById('navLinks').classList.toggle('open');
+  }
+
+  // Close nav on link click
+  document.querySelectorAll('.nav-links a').forEach(a => {
+    a.addEventListener('click', () => {
+      document.getElementById('navLinks').classList.remove('open');
+    });
+  });
+
+  // Scroll reveal
+  const reveals = document.querySelectorAll('.reveal');
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach((e, i) => {
+      if (e.isIntersecting) {
+        setTimeout(() => e.target.classList.add('visible'), i * 80);
+        observer.unobserve(e.target);
+      }
+    });
+  }, { threshold: 0.1 });
+
+  reveals.forEach(r => observer.observe(r));
+
+  // Gallery filter
+  function filterGallery(cat, btn) {
+    document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+    btn.classList.add('active');
+    document.querySelectorAll('.gallery-item').forEach(item => {
+      item.style.display = (cat === 'all' || item.dataset.cat === cat) ? 'block' : 'none';
+    });
+  }
+
+  // Lightbox data
+  const galleryData = [
+    { emoji: '🪵', label: 'Termite-Damaged Wood', tag: 'Termite Control', bg: 'linear-gradient(135deg,#3a2000,#7a4a10)' },
+    { emoji: '👷', label: 'Technician Spraying On-Site', tag: 'General Pest', bg: 'linear-gradient(135deg,#1a4a1a,#2a7a2a)' },
+    { emoji: '🌱', label: 'Soil Poisoning Application', tag: 'Soil Poisoning', bg: 'linear-gradient(135deg,#3a2800,#6b4a1a)' },
+    { emoji: '🐛', label: 'Termite Colony Inspection', tag: 'Termite Control', bg: 'linear-gradient(135deg,#4a1a00,#8a3a00)' },
+    { emoji: '💨', label: 'Backpack Misting – Outdoors', tag: 'General Pest', bg: 'linear-gradient(135deg,#0a2a3a,#1a5a6a)' },
+    { emoji: '🔍', label: 'Pre-Treatment Ocular Inspection', tag: 'Inspection', bg: 'linear-gradient(135deg,#2a1a00,#5a3a00)' },
+    { emoji: '🧑‍🔧', label: 'Soil Drilling Process', tag: 'Soil Poisoning', bg: 'linear-gradient(135deg,#1a3a1a,#2a6a2a)' },
+    { emoji: '🏠', label: 'Indoor Pest Treatment', tag: 'General Pest', bg: 'linear-gradient(135deg,#1a0a2a,#3a1a5a)' },
+    { emoji: '⚙️', label: 'Pre-Construction Soil Setup', tag: 'Soil Poisoning', bg: 'linear-gradient(135deg,#2a1800,#5a3800)' },
+    { emoji: '🤝', label: 'Nispecon Team', tag: 'Our Team', bg: 'linear-gradient(135deg,#003a1a,#007a3a)' },
+    { emoji: '🪵', label: 'Post-Treatment Follow-Up', tag: 'Termite Control', bg: 'linear-gradient(135deg,#3a2a00,#7a5a00)' },
+    { emoji: '🌿', label: 'Outdoor Garden Treatment', tag: 'General Pest', bg: 'linear-gradient(135deg,#002a3a,#005a7a)' },
+  ];
+
+  let currentLbIndex = 0;
+
+  function openLightbox(index) {
+    currentLbIndex = index;
+    renderLightbox();
+    document.getElementById('lightbox').classList.add('open');
+    document.body.style.overflow = 'hidden';
+  }
+
+  function renderLightbox() {
+    const d = galleryData[currentLbIndex];
+    const ph = document.getElementById('lbPlaceholder');
+    ph.style.background = d.bg;
+    ph.innerHTML = `<span style="font-size:5rem;">${d.emoji}</span>`;
+    document.getElementById('lbCaption').textContent = d.label;
+    document.getElementById('lbTag').textContent = d.tag;
+  }
+
+  function closeLightbox() {
+    document.getElementById('lightbox').classList.remove('open');
+    document.body.style.overflow = '';
+  }
+
+  function closeLightboxOutside(e) {
+    if (e.target === document.getElementById('lightbox')) closeLightbox();
+  }
+
+  function shiftLightbox(dir) {
+    currentLbIndex = (currentLbIndex + dir + galleryData.length) % galleryData.length;
+    renderLightbox();
+  }
+
+  // Keyboard nav for lightbox
+  document.addEventListener('keydown', e => {
+    const lb = document.getElementById('lightbox');
+    if (!lb.classList.contains('open')) return;
+    if (e.key === 'Escape') closeLightbox();
+    if (e.key === 'ArrowLeft') shiftLightbox(-1);
+    if (e.key === 'ArrowRight') shiftLightbox(1);
+  });
+
+
+  function handleSubmit(btn) {
+    btn.textContent = '✓ Message Sent!';
+    btn.style.background = '#2a7a2a';
+    btn.disabled = true;
+    setTimeout(() => {
+      btn.textContent = 'Send Inquiry →';
+      btn.style.background = '';
+      btn.disabled = false;
+    }, 3000);
+  }
+</script>
+
+<script src="https://cdn.jsdelivr.net/npm/emailjs-com@3/dist/email.min.js"></script>
+
+<script>
+(function(){
+  emailjs.init("FGvKIRdxcln1HZFae"); // Public Key
+})();
+</script>
+<script>
+document.getElementById("inquiryForm").addEventListener("submit", function(e) {
+  e.preventDefault();
+
+  const btn = this.querySelector(".form-submit");
+  btn.innerHTML = "Sending...";
+  btn.disabled = true;
+
+  emailjs.sendForm(
+    "service_2u3wmo6",     // Service ID
+    "template_t3oh5zq",    // Template ID
+    this
+  )
+  .then(function() {
+    btn.innerHTML = "Sent Successfully ✔";
+    btn.style.background = "#2ecc71";
+    document.getElementById("inquiryForm").reset();
+  }, function(error) {
+    btn.innerHTML = "Failed ❌ Try Again";
+    btn.style.background = "#cc1111";
+    console.error("EmailJS Error:", error);
+  })
+  .finally(() => {
+    btn.disabled = false;
+  });
+});
+</script>
+
+
+
+
+</body>
+</html>
